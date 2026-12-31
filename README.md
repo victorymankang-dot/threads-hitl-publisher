@@ -4,6 +4,8 @@
 
 앞 과제 [threads-ai-router](https://github.com/victorymankang-dot/threads-ai-router)를 넓힌 프로젝트입니다. 발행은 **모의 발행**이라 실제 Threads 계정에는 올라가지 않습니다. 설계와 검증 결과는 [REPORT.md](REPORT.md)에 있습니다.
 
+**웹 데모:** [threads-hitl-publisher-3zm5blwceyagjwghscu8he.streamlit.app](https://threads-hitl-publisher-3zm5blwceyagjwghscu8he.streamlit.app/) (접속 비밀번호 필요, 따로 전달)
+
 ![원문 대목과 나갈 글을 나란히 보여 주는 승인 화면](docs/demo_3_waiting.png)
 
 ## 넣을 수 있는 것
